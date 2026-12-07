@@ -21,13 +21,35 @@ The project combines practical security analysis with established cybersecurity 
 
 | Directory | Description |
 |---|---|
-| architecture/ | Current lab, proposed AWS and data flow diagrams |
-| threat-model/ | STRIDE threat analysis |
-| risk-assessment/ | Risk Register |
-| evidence/ | Docker, HTTP and ZAP testing evidence |
-| aws-architecture/ | Proposed AWS security controls |
-| compliance/ | NIST CSF 2.0 mapping |
-| reports/ | Final report, roadmap and ZAP findings |
+| `architecture/` | Current lab, proposed AWS and data flow diagrams |
+| `threat-model/` | STRIDE threat analysis |
+| `risk-assessment/` | Risk Register |
+| `evidence/` | Docker, HTTP and ZAP testing evidence |
+| `aws-architecture/` | Proposed AWS security controls |
+| `compliance/` | NIST CSF 2.0 mapping |
+| `reports/` | Final report, roadmap and ZAP findings |
+
+## Architecture Diagrams
+
+### 1. Current Local Environment
+
+The existing security lab runs locally on Ubuntu using Docker Engine and OWASP Juice Shop.
+
+![Local Environment](architecture/Local%20Environment.jpg)
+
+### 2. Proposed AWS Architecture
+
+A proposed cloud architecture designed to improve application security, network isolation, monitoring and container management.
+
+![Proposed AWS Architecture](architecture/Proposed_AWS_Architecture.jpg)
+
+**Note:** This architecture is a design proposal. No AWS resources were deployed as part of this project.
+
+### 3. Data Flow Diagram
+
+The DFD illustrates application communication, data flows and trust boundaries.
+
+![Data Flow Diagram](architecture/Data%20Flow.jpg)
 
 ## Security Analysis
 
@@ -43,7 +65,7 @@ The project includes:
 
 ## AWS Architecture
 
-A proposed AWS architecture was designed using:
+The proposed AWS architecture includes:
 
 - AWS WAF
 - Application Load Balancer
@@ -52,11 +74,30 @@ A proposed AWS architecture was designed using:
 - Amazon ECR
 - Amazon CloudWatch
 
-**Note:** The AWS architecture is a design proposal. No AWS resources were deployed as part of this project.
+These components are proposed security controls and infrastructure elements, not deployed resources.
 
 ## Project Deliverables
 
-The repository contains architecture diagrams, security testing evidence, threat analysis, risk assessment, AWS security recommendations and a 12-month security improvement roadmap.
+- Current and proposed architecture diagrams.
+- Data Flow Diagram (DFD).
+- STRIDE threat analysis.
+- Risk Register.
+- Docker and HTTP security evidence.
+- OWASP ZAP scan results.
+- AWS security control recommendations.
+- NIST CSF 2.0 mapping.
+- 12-month security improvement roadmap.
+- Final project report.
+
+## Key Reports
+
+- [Final Report](reports/final-report.md)
+- [STRIDE Analysis](threat-model/stride-analysis.md)
+- [Risk Register](risk-assessment/risk-register.md)
+- [ZAP Findings](reports/zap-findings.md)
+- [AWS Security Controls](aws-architecture/security-controls.md)
+- [NIST CSF 2.0 Mapping](compliance/nist-csf-mapping.md)
+- [12-Month Security Roadmap](reports/security-roadmap.md)
 
 ## Limitations
 
@@ -67,7 +108,3 @@ AWS controls are proposed recommendations and have not been deployed or tested.
 ## Conclusion
 
 This project demonstrates a structured approach to identifying application security threats, assessing risks and designing a more secure cloud-oriented architecture.
-
-
-
-
