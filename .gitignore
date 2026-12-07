@@ -1,0 +1,22 @@
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+credentials
+.aws/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+

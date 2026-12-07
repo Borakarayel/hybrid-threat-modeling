@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="QREHbzlC8NxO24P7wZFw">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-1" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=light-dark(#000000,#FFFFFF);dashed=0;fontFamily=Helvetica;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;AWS Cloud&lt;/font&gt;" vertex="1">
+          <mxGeometry height="231" width="631" x="239" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-162" parent="Z1tDg01rxfB-Gjis-pcq-1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#10739e;fillColor=#b1ddf0;verticalAlign=top;align=left;spacingLeft=30;strokeWidth=2;perimeterSpacing=0;" value="Public subnet" vertex="1">
+          <mxGeometry height="170" width="90.65" x="89.43" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-86" parent="Z1tDg01rxfB-Gjis-pcq-1" style="sketch=0;outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;labelPerimeter=1;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="58.54" width="58.54" x="106" y="81.06" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-114" edge="1" parent="Z1tDg01rxfB-Gjis-pcq-1" source="Z1tDg01rxfB-Gjis-pcq-83" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);" target="Z1tDg01rxfB-Gjis-pcq-86" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-83" parent="Z1tDg01rxfB-Gjis-pcq-1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.waf_web_application_firewall;fontFamily=Helvetica;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="61.4" width="69.93" x="7" y="78.2" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-85" parent="Z1tDg01rxfB-Gjis-pcq-1" style="text;whiteSpace=wrap;fontStyle=0;fontSize=11;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="AWS WAF &#xa;(Web App.&#xa; Firewall)" vertex="1">
+          <mxGeometry height="48" width="58.54" x="12.7" y="139.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-94" edge="1" parent="Z1tDg01rxfB-Gjis-pcq-1" source="Z1tDg01rxfB-Gjis-pcq-86" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontFamily=Helvetica;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);" target="Z1tDg01rxfB-Gjis-pcq-90" value="">
+          <mxGeometry relative="1" x="0.5935" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-90" parent="Z1tDg01rxfB-Gjis-pcq-1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=light-dark(#000000,#FFFFFF);dashed=0;fontFamily=Helvetica;" value="VPC - Private Subnet" vertex="1">
+          <mxGeometry height="200" width="301.16" x="193" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-91" parent="Z1tDg01rxfB-Gjis-pcq-90" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.fargate;labelPerimeter=1;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="58.54" width="58.54" x="16" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-97" parent="Z1tDg01rxfB-Gjis-pcq-90" style="text;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;fontSize=11;fontFamily=Helvetica;fontStyle=0;fontColor=light-dark(#000000,#FFFFFF);" value="ECS &#xa;Fargate " vertex="1">
+          <mxGeometry height="38" width="69.93" x="10.31" y="117.28000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-101" edge="1" parent="Z1tDg01rxfB-Gjis-pcq-90" source="Z1tDg01rxfB-Gjis-pcq-98" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontFamily=Helvetica;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);" target="Z1tDg01rxfB-Gjis-pcq-100" value="">
+          <mxGeometry relative="1" x="-0.0114" as="geometry">
+            <Array as="points">
+              <mxPoint x="188" y="95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-98" parent="Z1tDg01rxfB-Gjis-pcq-90" style="sketch=0;outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.container_2;labelPerimeter=1;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="45.16" width="69.93" x="108" y="72.12" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-100" parent="Z1tDg01rxfB-Gjis-pcq-90" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.database;labelPerimeter=1;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="61.4" width="61.4" x="218" y="63.99999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-105" parent="Z1tDg01rxfB-Gjis-pcq-90" style="text;whiteSpace=wrap;fontSize=11;align=center;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="Juice Shop Container" vertex="1">
+          <mxGeometry height="40" width="62.18" x="111.88" y="122.28000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-109" parent="Z1tDg01rxfB-Gjis-pcq-90" style="text;whiteSpace=wrap;fontSize=11;align=center;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="Application&#xa;Data" vertex="1">
+          <mxGeometry height="40" width="62.18" x="218" y="123.74000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-155" edge="1" parent="Z1tDg01rxfB-Gjis-pcq-90" source="Z1tDg01rxfB-Gjis-pcq-91" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontFamily=Helvetica;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="Z1tDg01rxfB-Gjis-pcq-98" value="">
+          <mxGeometry relative="1" x="0.1429" as="geometry">
+            <mxPoint x="73" y="97" as="sourcePoint" />
+            <mxPoint x="113" y="97" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-150" edge="1" parent="Z1tDg01rxfB-Gjis-pcq-90" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;labelPadding=0 4;startArrow=classic;startFill=1;endArrow=none;endFill=0;dashed=1;labelBackgroundColor=default;exitX=1;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;strokeWidth=2;" value="&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Container Image Pull&lt;br&gt; (Deployment / Startup)&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;">
+          <mxGeometry relative="1" x="0.26" y="-2" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="71.45999999999998" y="35" />
+            </Array>
+            <mxPoint x="68.00000000000017" y="63.999999999999886" as="sourcePoint" />
+            <mxPoint x="339" y="35" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-95" parent="Z1tDg01rxfB-Gjis-pcq-1" style="text;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;fontSize=11;fontFamily=Helvetica;fontStyle=0;fontColor=light-dark(#000000,#FFFFFF);" value="Application&#xa;Load&#xa;Balancer " vertex="1">
+          <mxGeometry height="48" width="83.53" x="95.5" y="139.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-107" parent="Z1tDg01rxfB-Gjis-pcq-1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecr;labelPerimeter=1;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="532" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-110" parent="Z1tDg01rxfB-Gjis-pcq-1" style="text;whiteSpace=wrap;fontSize=11;align=center;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="Amazon ECR&#xa;(Image Registry)" vertex="1">
+          <mxGeometry height="40" width="83.53" x="515.8499999999999" y="63.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-111" parent="Z1tDg01rxfB-Gjis-pcq-1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;labelPerimeter=1;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="532" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-112" parent="Z1tDg01rxfB-Gjis-pcq-1" style="text;whiteSpace=wrap;fontSize=11;align=center;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="Amazon CloudWatch &#xa;(Logs &amp; Monitoring)" vertex="1">
+          <mxGeometry height="40" width="106.77" x="504.23" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-159" edge="1" parent="Z1tDg01rxfB-Gjis-pcq-1" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;curved=0;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;strokeWidth=2;" target="Z1tDg01rxfB-Gjis-pcq-111" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;code&gt;&lt;span&gt;Container Logs&lt;/span&gt;&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&#xa;&#xa;">
+          <mxGeometry relative="1" x="0.2963" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="384.46" y="177" />
+            </Array>
+            <mxPoint x="261.00000000000017" y="132.53999999999996" as="sourcePoint" />
+            <mxPoint x="525.4600000000003" y="160.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-77" parent="1" style="sketch=0;outlineConnect=0;fontColor=light-dark(#000000,#FFFFFF);gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.user;labelBackgroundColor=none;fontFamily=Helvetica;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="123.16" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;fontSize=11;labelBackgroundColor=none;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="External&lt;br&gt;User" vertex="1">
+          <mxGeometry height="30" width="74.32" x="110" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-79" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;fontSize=11;labelBackgroundColor=none;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="HTTP" vertex="1">
+          <mxGeometry height="20" width="14" x="189.16" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-82" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;dashed=1;fontSize=11;align=center;labelBackgroundColor=none;fontFamily=Helvetica;fontColor=light-dark(#000000,#FFFFFF);" value="">
+          <mxGeometry relative="1" x="-0.24" as="geometry">
+            <mxPoint x="176" y="336" as="sourcePoint" />
+            <mxPoint x="226" y="336" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z1tDg01rxfB-Gjis-pcq-115" parent="1" style="whiteSpace=wrap;strokeWidth=0;fillColor=#0050ef;fontColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=#001DBC;fontSize=14;fontStyle=1;fontFamily=Helvetica;" value="AWS CLOUD " vertex="1">
+          <mxGeometry height="38" width="150" x="510" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
