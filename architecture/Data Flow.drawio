@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-1" parent="1" style="html=1;fontColor=#FF3333;fontStyle=1;align=left;verticalAlign=top;spacing=0;labelBorderColor=none;fillColor=none;dashed=1;strokeWidth=2;strokeColor=#FF3333;spacingLeft=4;spacingTop=-3;" value="Trust Boundary 1 -&amp;nbsp;&lt;code&gt;Untrusted to Application&lt;/code&gt;" vertex="1">
-          <mxGeometry height="260" width="650" x="346.84000000000003" y="140" as="geometry" />
+          <mxGeometry height="260" width="633.16" x="346.84" y="140" as="geometry" />
         </mxCell>
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-2" parent="1" style="html=1;fontColor=#FF3333;fontStyle=1;align=left;verticalAlign=top;spacing=0;labelBorderColor=none;fillColor=default;dashed=1;strokeWidth=2;strokeColor=#FF3333;spacingLeft=4;spacingTop=-3;" value="Trust Boundary 2 -&amp;nbsp;&lt;code&gt;Application to Data&lt;/code&gt;" vertex="1">
           <mxGeometry height="210" width="281.84" x="535" y="170" as="geometry" />
@@ -13,14 +13,14 @@
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-3" parent="1" style="whiteSpace=wrap;strokeWidth=0;fillColor=#0050ef;fontColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=#001DBC;fontSize=14;fontStyle=1;fontFamily=Helvetica;" value="Data Flow" vertex="1">
           <mxGeometry height="38" width="150" x="596.8399999999999" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="Grt3LoeUZhbJ1IrgZBy2-4" edge="1" parent="1" source="Grt3LoeUZhbJ1IrgZBy2-5" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="Grt3LoeUZhbJ1IrgZBy2-2" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="SbSUWwZnmUsQEQ9tAjW7-5" edge="1" parent="1" source="Grt3LoeUZhbJ1IrgZBy2-5" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="Grt3LoeUZhbJ1IrgZBy2-1" value="">
+          <mxGeometry relative="1" x="0.4102" as="geometry" />
         </mxCell>
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-5" parent="1" style="whiteSpace=wrap;" value="External User" vertex="1">
           <mxGeometry height="110" width="69.93" x="206" y="229" as="geometry" />
         </mxCell>
-        <mxCell id="Grt3LoeUZhbJ1IrgZBy2-6" edge="1" parent="1" source="Grt3LoeUZhbJ1IrgZBy2-7" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);" target="Grt3LoeUZhbJ1IrgZBy2-9" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="SbSUWwZnmUsQEQ9tAjW7-7" edge="1" parent="1" source="Grt3LoeUZhbJ1IrgZBy2-7" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.009;entryY=0.52;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="Grt3LoeUZhbJ1IrgZBy2-2" value="">
+          <mxGeometry relative="1" x="0.3878" as="geometry" />
         </mxCell>
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-7" parent="1" style="rounded=1;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="P1: Web Application&#xa;(Juice Shop)" vertex="1">
           <mxGeometry height="120" width="103.42" x="375.9200000000001" y="219" as="geometry" />
@@ -31,8 +31,8 @@
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;rounded=1;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="D1: Aplication&#xa; Data&#xa;&#xa;" vertex="1">
           <mxGeometry height="120" width="120.84" x="543.69" y="219.5" as="geometry" />
         </mxCell>
-        <mxCell id="Grt3LoeUZhbJ1IrgZBy2-10" edge="1" parent="1" source="Grt3LoeUZhbJ1IrgZBy2-11" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="Grt3LoeUZhbJ1IrgZBy2-12" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="Grt3LoeUZhbJ1IrgZBy2-10" edge="1" parent="1" source="Grt3LoeUZhbJ1IrgZBy2-2" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Grt3LoeUZhbJ1IrgZBy2-12" value="">
+          <mxGeometry relative="1" x="-0.2997" as="geometry" />
         </mxCell>
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-11" parent="1" style="rounded=0;dashed=1;dashPattern=12 12;strokeColor=default;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="P1: Web &#xa;Application" vertex="1">
           <mxGeometry height="120" width="103.42" x="689.84" y="219.5" as="geometry" />
@@ -41,10 +41,10 @@
           <mxGeometry height="110" width="69.93" x="892.29" y="219" as="geometry" />
         </mxCell>
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-13" parent="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="1. HTTP Request" vertex="1">
-          <mxGeometry height="30" width="60" x="286.84000000000003" y="239" as="geometry" />
+          <mxGeometry height="30" width="60" x="281" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="Grt3LoeUZhbJ1IrgZBy2-14" parent="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="2. Data Read - Write" vertex="1">
-          <mxGeometry height="40" width="62.18" x="479.84000000000003" y="230" as="geometry" />
+        <mxCell id="Grt3LoeUZhbJ1IrgZBy2-14" parent="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="2. Data Read /&#xa;Write" vertex="1">
+          <mxGeometry height="40" width="62.18" x="479.34" y="230" as="geometry" />
         </mxCell>
         <mxCell id="Grt3LoeUZhbJ1IrgZBy2-15" parent="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;fontColor=light-dark(#000000,#FFFFFF);whiteSpace=wrap;" value="3. HTTP Response" vertex="1">
           <mxGeometry height="40" width="62.18" x="819.51" y="229" as="geometry" />
